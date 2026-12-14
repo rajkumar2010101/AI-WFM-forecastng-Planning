@@ -1,2 +1,12 @@
-# AI-WFM-forecastng-Planning
-Developed a predictive analytics solution to forecast contact center workload using historical data, trend analysis, seasonality, and machine learning techniques.
+# AI WFM Forecasting & Planning
+
+A Streamlit workforce-management app for weekly call-volume forecasting and staffing planning.
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Upload a CSV or Excel file with `Year`, `Week`, and Monday-to-Friday volume columns (`Mon` through `Fri`).
